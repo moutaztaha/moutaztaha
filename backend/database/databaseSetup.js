@@ -1,7 +1,7 @@
 import sqlite3 from 'sqlite3';
 import bcrypt from 'bcryptjs';
 
-const DBSOURCE = './backend/database/wms.db'; // Path relative to project root
+const DBSOURCE = './database/wms.db'; // Path relative to project root
 
 const db = new sqlite3.Database(DBSOURCE, (err) => {
   if (err) {
