@@ -1,0 +1,5 @@
+This is a placeholder for a real Excel template. It should contain the following headers in the first sheet:
+Name,SKU,Quantity,Min Stock,Max Stock
+And example rows like:
+Sample Item 1,SKU001,100,10,200
+Sample Item 2,SKU002,50,5,150

@@ -1,0 +1,6 @@
+Name,SKU,Quantity,Min Stock,Max Stock
+Sample Item 1,SKU001,100,10,200
+Sample Item 2,SKU002,50,5,150
+Sample Item 3 (No Min/Max),SKU003,75,0,0
+Sample Item 4 (Understocked),SKU004,5,10,50
+Sample Item 5 (Overstocked),SKU005,100,20,80
