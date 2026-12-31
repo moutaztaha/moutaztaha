@@ -37,3 +37,11 @@ Pioneering the ultimate **all-in-one Furniture Industry ERP Super-App** — conn
 - **Languages & Frameworks:** TypeScript, Node.js, NestJS, React, Next.js, Electron, Python, Flask, FastAPI, PySide6, C# / .NET, Rust
 - **Data & AI:** PostgreSQL, Prisma, Neo4j, Elasticsearch, Redis, SQLite, Local LLMs (LM Studio / Ollama), Whisper, OCR, Image-to-3D (NVIDIA CUDA)
 - **Infrastructure:** Docker, Docker Compose, GitHub Actions, Automated Backups
+
+---
+
+## Connect with Me
+
+- **LinkedIn:** [linkedin.com/in/moataz-taha-2b3b67347](https://www.linkedin.com/in/moataz-taha-2b3b67347/)
+- **Discussions & Architecture:** [Furniture Factories ERP System Discussions](https://github.com/moutaztaha/furniture-factories-erp-sys/discussions)
+- **Contribute:** [Good First Issues](https://github.com/moutaztaha/furniture-factories-erp-sys/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
