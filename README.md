@@ -5,16 +5,16 @@ Pioneering the ultimate **all-in-one Furniture Industry ERP Super-App** — conn
 
 ---
 
-## Main Flagship Project: [`furniture-pms`](https://github.com/moutaztaha/furniture-pms)
+## Main Flagship Project: [Furniture Factories ERP System](https://github.com/moutaztaha/furniture-factories-erp-sys)
 
-[![CI](https://github.com/moutaztaha/furniture-pms/actions/workflows/ci.yml/badge.svg)](https://github.com/moutaztaha/furniture-pms/actions/workflows/ci.yml)
+[![CI](https://github.com/moutaztaha/furniture-factories-erp-sys/actions/workflows/ci.yml/badge.svg)](https://github.com/moutaztaha/furniture-factories-erp-sys/actions/workflows/ci.yml)
 
-**`furniture-pms`** is my core open-source platform for running an entire furniture factory from one connected system:
+**`furniture-factories-erp-sys`** is my core open-source platform for running an entire furniture factory from one connected system:
 
 - **Built Today:** 40+ NestJS modules covering Orders, Precalculated Orders, Multi-Route Workflows, Parametric BOM & Formula Engine, Cutting, Shop-Floor QR Tracking, Machines, Capacity, Inventory, Logistics, Full Accounting/GL/VAT, ZATCA XML/QR foundation, HR, Real-Time Chat, Local AI Order Import (LM Studio / Ollama + Tesseract OCR), Bilingual EN/AR RTL UI, and Electron desktop packaging.
-- **Quick Start:** `git clone https://github.com/moutaztaha/furniture-pms.git` → `npm install` → configure `.env` → `npm run db:generate --workspace=backend && npm run db:migrate && npm run db:seed && npm run dev`
+- **Quick Start:** `git clone https://github.com/moutaztaha/furniture-factories-erp-sys.git` → `npm install` → configure `.env` → `npm run db:generate --workspace=backend && npm run db:migrate && npm run db:seed && npm run dev`
 - **Help Wanted / Open Roadmap:** We are actively looking for contributors on **Docker Compose deployment**, **CAD/CAM & Screen-to-Machine CNC post-processors** (DXF, CIX, MPR, Beam Saw), **3D parametric configurator**, **online storefront & customer portal**, **ZATCA Phase 2 live signing**, and **test coverage**.
-- 👉 Read the full **[Roadmap & Contributor Guide](https://github.com/moutaztaha/furniture-pms/blob/main/ROADMAP.md)** or pick a **[`good first issue`](https://github.com/moutaztaha/furniture-pms/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)**!
+- 👉 Read the full **[Roadmap & Contributor Guide](https://github.com/moutaztaha/furniture-factories-erp-sys/blob/main/ROADMAP.md)** or pick a **[`good first issue`](https://github.com/moutaztaha/furniture-factories-erp-sys/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)**!
 
 ---
 
