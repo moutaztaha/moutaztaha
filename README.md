@@ -5,26 +5,28 @@ Pioneering the ultimate **all-in-one Furniture Industry ERP Super-App** — conn
 
 ---
 
-## My Vision
+## Main Flagship Project: [`furniture-pms`](https://github.com/moutaztaha/furniture-pms)
 
-Most furniture factories juggle disconnected spreadsheets, legacy CAD/CAM tools, separate ERP software, and manual paper shop-floor travelers. My mission is to link every department together so one platform handles the full lifecycle of a furniture order:
+[![CI](https://github.com/moutaztaha/furniture-pms/actions/workflows/ci.yml/badge.svg)](https://github.com/moutaztaha/furniture-pms/actions/workflows/ci.yml)
 
-```text
-Design & 3D Concept → Commercial & Online Sales → Technical Office & BOM/MRP
-        → CAD/CAM & Screen-to-Machine CNC → Shop Floor (QR Tracking)
-        → Quality Control → Delivery, Accounting & Analytics
-```
+**`furniture-pms`** is my core open-source platform for running an entire furniture factory from one connected system:
+
+- **Built Today:** 40+ NestJS modules covering Orders, Precalculated Orders, Multi-Route Workflows, Parametric BOM & Formula Engine, Cutting, Shop-Floor QR Tracking, Machines, Capacity, Inventory, Logistics, Full Accounting/GL/VAT, ZATCA XML/QR foundation, HR, Real-Time Chat, Local AI Order Import (LM Studio / Ollama + Tesseract OCR), Bilingual EN/AR RTL UI, and Electron desktop packaging.
+- **Quick Start:** `git clone https://github.com/moutaztaha/furniture-pms.git` → `npm install` → configure `.env` → `npm run db:generate --workspace=backend && npm run db:migrate && npm run db:seed && npm run dev`
+- **Help Wanted / Open Roadmap:** We are actively looking for contributors on **Docker Compose deployment**, **CAD/CAM & Screen-to-Machine CNC post-processors** (DXF, CIX, MPR, Beam Saw), **3D parametric configurator**, **online storefront & customer portal**, **ZATCA Phase 2 live signing**, and **test coverage**.
+- 👉 Read the full **[Roadmap & Contributor Guide](https://github.com/moutaztaha/furniture-pms/blob/main/ROADMAP.md)** or pick a **[`good first issue`](https://github.com/moutaztaha/furniture-pms/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)**!
 
 ---
 
-## Featured Open-Source Projects
+## Companion Furniture Tech & Other Open-Source Projects
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **[furniture-pms](https://github.com/moutaztaha/furniture-pms)** | Production Management System (PMS / MES / ERP) with multi-route workflows, QR shop-floor tracking, cutting optimization, inventory, accounting, ZATCA e-invoicing, HR, and AI-assisted order import. | NestJS, Prisma, PostgreSQL, React, Vite, Electron, TypeScript |
 | **[furniture-bom-system](https://github.com/moutaztaha/furniture-bom-system)** | Bill of Materials (BOM), MRP, cabinet modeling, hardware/edge-banding rules, offcuts, CNC optimization, purchase orders, and cost variance tracking. | Node.js, Express, PostgreSQL, React, Ant Design |
 | **[3d-ultra](https://github.com/moutaztaha/3d-ultra)** | Local NVIDIA CUDA Image-to-3D, Relief Studio (for CNC carving), part segmentation, and precision CAD/DXF workspace with WDDM-safe VRAM management. | Python, Flask, PyTorch, CUDA, SAM 3D, Hunyuan3D |
+| **[flaui-menu-capture](https://github.com/moutaztaha/flaui-menu-capture)** | Automated Windows GUI menu crawler & interactive HTML/Markdown/JSON training manual generator powered by FlaUI (.NET 8). | C#, .NET 8, FlaUI, WinForms |
 | **[universal-scraper-desktop](https://github.com/moutaztaha/universal-scraper-desktop)** | Extensible Windows desktop web scraping and offline SQLite archiving app with declarative YAML profiles, live selector builder, and headless CLI. | Python, PySide6, Scrapling, SQLite, Pydantic |
+| **[egyptian-arabic-subtitle-translator](https://github.com/moutaztaha/egyptian-arabic-subtitle-translator)** | Offline AI video subtitle translator targeting natural Egyptian Arabic dialect with RTL timeline editor and FFmpeg rendering. | Whisper, LM Studio, FastAPI, Express, React, FFmpeg |
 | **[perfumemind-ai](https://github.com/moutaztaha/perfumemind-ai)** | Autonomous AI-powered perfume intelligence platform featuring multi-service crawling, knowledge-graph similarity, vector search, and recommendations. | NestJS, Next.js, Prisma, PostgreSQL, Neo4j, Elasticsearch, Redis, Docker |
 
 ---
@@ -33,9 +35,5 @@ Design & 3D Concept → Commercial & Online Sales → Technical Office & BOM/MRP
 
 - **Manufacturing & Industrial Tech:** Furniture ERP/MES, Parametric Cabinetry & BOM, Screen-to-Machine CNC, Beam Saw & Nesting Optimization, CAD/CAM Automation, QR Shop-Floor Tracking
 - **Languages & Frameworks:** TypeScript, Node.js, NestJS, React, Next.js, Electron, Python, Flask, FastAPI, PySide6, C# / .NET, Rust
-- **Data & AI:** PostgreSQL, Prisma, Neo4j, Elasticsearch, Redis, SQLite, Local LLMs (LM Studio / Ollama), OCR, Image-to-3D (NVIDIA CUDA)
+- **Data & AI:** PostgreSQL, Prisma, Neo4j, Elasticsearch, Redis, SQLite, Local LLMs (LM Studio / Ollama), Whisper, OCR, Image-to-3D (NVIDIA CUDA)
 - **Infrastructure:** Docker, Docker Compose, GitHub Actions, Automated Backups
-
----
-
-*Always open to connecting with engineers, furniture manufacturers, and open-source contributors working on industrial software, CAD/CAM, and practical AI automation.*
