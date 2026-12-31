@@ -11,9 +11,9 @@ Pioneering the ultimate **all-in-one Furniture Industry ERP Super-App** — conn
 
 **`furniture-factories-erp-sys`** is my core open-source platform for running an entire furniture factory from one connected system:
 
-- **Built Today:** 40+ NestJS modules covering Orders, Precalculated Orders, Multi-Route Workflows, Parametric BOM & Formula Engine, Cutting, Shop-Floor QR Tracking, Machines, Capacity, Inventory, Logistics, Full Accounting/GL/VAT, ZATCA XML/QR foundation, HR, Real-Time Chat, Local AI Order Import (LM Studio / Ollama + Tesseract OCR), Bilingual EN/AR RTL UI, and Electron desktop packaging.
-- **Quick Start:** `git clone https://github.com/moutaztaha/furniture-factories-erp-sys.git` → `npm install` → configure `.env` → `npm run db:generate --workspace=backend && npm run db:migrate && npm run db:seed && npm run dev`
-- **Help Wanted / Open Roadmap:** We are actively looking for contributors on **Docker Compose deployment**, **CAD/CAM & Screen-to-Machine CNC post-processors** (DXF, CIX, MPR, Beam Saw), **3D parametric configurator**, **online storefront & customer portal**, **ZATCA Phase 2 live signing**, and **test coverage**.
+- **Built Today:** 40+ NestJS modules covering Orders, Precalculated Orders, Multi-Route Workflows, Parametric BOM & Formula Engine, Cutting, Shop-Floor QR Tracking, Machines, Capacity, Inventory, Logistics, Full Accounting/GL/VAT, ZATCA XML/QR foundation, HR, Real-Time Chat, Local AI Order Import (LM Studio / Ollama + Tesseract OCR), Bilingual EN/AR RTL UI, Electron desktop packaging, and **one-command Docker Compose deployment**.
+- **Quick Start (1 Command):** `git clone https://github.com/moutaztaha/furniture-factories-erp-sys.git && cd furniture-factories-erp-sys && docker compose up --build` (open `http://localhost:8080`)
+- **Help Wanted / Open Roadmap:** We are actively looking for contributors on **CAD/CAM & Screen-to-Machine CNC post-processors** (DXF, CIX, MPR, Beam Saw), **3D parametric configurator**, **online storefront & customer portal**, **ZATCA Phase 2 live signing**, and **test coverage & screenshots**.
 - 👉 Read the full **[Roadmap & Contributor Guide](https://github.com/moutaztaha/furniture-factories-erp-sys/blob/main/ROADMAP.md)** or pick a **[`good first issue`](https://github.com/moutaztaha/furniture-factories-erp-sys/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)**!
 
 ---
